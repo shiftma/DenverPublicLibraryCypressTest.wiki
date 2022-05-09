@@ -3,7 +3,7 @@ Navigate to a Denver public library [url](https://catalog.denverlibrary.org/)
 
 ## Requirements:
 
-As a user I want to be able to search for a certain information via quick search.
+As a user I want to be able to search for a certain information via a quick search.
 
 **Scenario**: User can search for a book that exist in DB
 * **Given**: User navigate to the main page
